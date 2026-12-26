@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="zh-CN"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name=theme-color content="#f7f7fc"><title>小期 · DDL 清单</title><link rel=manifest href="app.webmanifest"><link rel=apple-touch-icon href="192.png"><link rel=stylesheet href="style.css">
+<main><header><div><div id="today"></div><h1>我的 DDL</h1><button class="primary" id="add">＋ 新增 DDL</button></div><img src="rabbit.svg" alt=""></header>
+<nav><button id="todo"></button><button id="done"></button></nav><section id="list"></section></main>
+<dialog id="editor"><form id="form"><div class="row"><h2 id="heading"></h2><button type=button id="closeBtn" aria-label="关闭">×</button></div>
+<label>描述<input id="desc" required maxlength="180" placeholder="要完成什么？" autofocus></label>
+<label>截止时间<input id="dueAt" required type=datetime-local></label>
+<div>子任务</div><div id="steps"></div><button type=button id="more">＋ 添加子任务</button>
+<div class="row actions"><button type=button id="remove">删除</button><button class=primary>保存</button></div></form></dialog>
+<script src="app.js"></script></html>
